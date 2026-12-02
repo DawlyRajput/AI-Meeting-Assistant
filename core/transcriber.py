@@ -3,7 +3,7 @@ import os
 
 WHISPER_MODEL = os.getenv("WHISPER_MODEL","small")
 
-_model=None
+
 
 def load_model():
     global _model
